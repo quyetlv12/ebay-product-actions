@@ -1,0 +1,33 @@
+{
+  "name": "ebay-product-actions",
+  "version": "1.0.0",
+  "description": "A comprehensive library for automating eBay product interactions including image clicking, scrolling, reviews viewing, and seller actions",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ebay",
+    "automation",
+    "puppeteer",
+    "product-actions",
+    "web-scraping",
+    "e-commerce"
+  ],
+  "author": "lequy",
+  "license": "MIT",
+  "peerDependencies": {
+    "puppeteer": "^21.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/quyetlv12/ebay-product-actions.git"
+  },
+  "bugs": {
+    "url": "https://github.com/quyetlv12/ebay-product-actions/issues"
+  },
+  "homepage": "https://github.com/quyetlv12/ebay-product-actions#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

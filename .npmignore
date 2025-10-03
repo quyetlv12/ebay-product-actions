@@ -1,0 +1,45 @@
+# Development files
+.git/
+.gitignore
+.npmignore
+
+# Documentation (keep README.md)
+docs/
+examples/
+
+# Test files
+test/
+tests/
+*.test.js
+*.spec.js
+coverage/
+
+# Development dependencies
+.eslintrc*
+.prettierrc*
+.editorconfig
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Environment files
+.env*
+
+# Build artifacts (if any)
+build/
+dist/
+lib/
+
+# Source maps
+*.map
