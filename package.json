@@ -1,7 +1,7 @@
 {
   "name": "ebay-product-actions",
-  "version": "1.0.0",
-  "description": "A comprehensive library for automating eBay product interactions including image clicking, scrolling, reviews viewing, and seller actions",
+  "version": "1.1.0",
+  "description": "A comprehensive library for automating eBay product interactions including image clicking, scrolling, reviews viewing, and seller actions (Obfuscated version for code protection)",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -29,5 +29,8 @@
   "homepage": "https://github.com/quyetlv12/ebay-product-actions#readme",
   "engines": {
     "node": ">=14.0.0"
+  },
+  "devDependencies": {
+    "javascript-obfuscator": "^4.1.1"
   }
 }
